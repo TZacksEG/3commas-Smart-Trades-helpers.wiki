@@ -1,6 +1,7 @@
 # How to get exchange account number from 3commas
 
 1. Go to Dashboard
+
 ![image](https://user-images.githubusercontent.com/106902748/194079818-c686c745-ff5c-47f2-9fc4-9264648c5d0e.png)
 
 2. find your exchange account and click on **View** ( eye icon ) 
